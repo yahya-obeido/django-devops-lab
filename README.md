@@ -1,4 +1,4 @@
-# Django DevOps Lab
+# Django Devops Lab
 
 A clean, production-ready Django project scaffold designed for learning and practicing **DevOps workflows**, **CI/CD**, and **deployment best practices** with Django.
 
